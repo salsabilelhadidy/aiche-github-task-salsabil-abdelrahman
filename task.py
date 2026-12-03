@@ -1,13 +1,6 @@
-def introduce_member():
-    name = "YOUR NAME"
-    department = "YOUR DEPARTMENT"
-    university = "Cairo University"
-    interest = "YOUR TECHNICAL INTEREST"
-
+def introduce_member(name, university, department, interest ):
     print("=== AIChE Cairo University Chapter ===")
     print(f"Name: {name}")
     print(f"Department: {department}")
     print(f"University: {university}")
     print(f"Technical Interest: {interest}")
-
-introduce_member()
