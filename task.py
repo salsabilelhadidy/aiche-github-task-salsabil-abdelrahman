@@ -6,8 +6,8 @@ def introduce_member(name, university, department, interest, GPA, Graduation_yea
     print(f"GPA: {GPA}")
     print(f"Graduation Year: {Graduation_year}")
     print("="*40)
-    print("=== AIChE CU Chapter - Team Members ===")
+    print("=== AIChE Cairo University Chapter - Team Members ===")
 introduce_member("Salsabil", "Cairo university", "Chemical engineering", "Software engineering", "2.62", "2030")
 introduce_member("Abdelrahman", "Cairo university", "Chemical engineering", "Software engineering", "2.55", "2030")
 
-#Thank you :)
+#Thank you:)
